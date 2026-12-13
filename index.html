@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RemNootService — Ремонт ноутбуков и компьютеров в Дзержинском | Гарантия</title>
+<meta name="description" content="Профессиональный ремонт ноутбуков, компьютеров и телевизоров в Дзержинском. Бесплатная диагностика без разборки или при ремонте. Гарантия на все работы. Тел. 8 995 117 09 16.">
+<meta name="keywords" content="ремонт ноутбуков Дзержинский, ремонт компьютеров Дзержинский, RemNootService, РемНоотСервис, замена термоинтерфейса, сборка системного блока, ремонт телевизоров, ремонт материнских плат">
+<link rel="canonical" href="https://remnoot.clients.site/">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="RemNootService — Ремонт ноутбуков и компьютеров в Дзержинском">
+<meta property="og:description" content="Гарантия на все работы. Бесплатная диагностика. Ремонт ноутбуков от 3500 ₽, ПК от 3500 ₽, телевизоров от 10 000 ₽. ул. Лесная, 11, Дзержинский.">
+<meta property="og:url" content="https://remnoot.clients.site/">
+<meta property="og:locale" content="ru_RU">
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230f2a4a'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23ff6b35'>R</text></svg>">
+<!-- Schema.org LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "RemNootService",
+  "description": "Ремонт ноутбуков, компьютеров, моноблоков и телевизоров в Дзержинском. Бесплатная диагностика и гарантия на все работы.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "ул. Лесная, 11",
+    "addressLocality": "Дзержинский",
+    "addressRegion": "Московская область",
+    "addressCountry": "RU"
+  },
+  "telephone": "+79951170916",
+  "email": "remnootservice@gmail.com",
+  "url": "https://remnoot.clients.site/",
+  "sameAs": [
+    "https://vk.com/remnoot",
+    "https://t.me/remnooteservice"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "11:00",
+      "closes": "20:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "11:00",
+      "closes": "18:00"
+    }
+  ],
+  "priceRange": "₽₽"
+}
+</script>
+<style>
+  :root{
+    --navy:#0f2a4a;
+    --navy-light:#1b3a63;
+    --bg:#f5f7fa;
+    --white:#ffffff;
+    --accent:#ff6b35;
+    --accent-dark:#e8541f;
+    --text:#1a1a2e;
+    --muted:#6b7280;
+    --line:#e2e8f0;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(15,42,74,.08);
+    --shadow-lg:0 12px 40px rgba(15,42,74,.14);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter','Segoe UI',Roboto,Arial,sans-serif;
+    color:var(--text);background:var(--bg);line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .container{max-width:1180px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{line-height:1.25;font-weight:800;color:var(--navy)}
+  h1{font-size:clamp(28px,4vw,46px)}
+  h2{font-size:clamp(24px,3vw,34px);margin-bottom:14px}
+  h3{font-size:19px}
+  section{padding:64px 0}
+  .section-head{max-width:720px;margin:0 auto 40px;text-align:center}
+  .section-head p{color:var(--muted);font-size:17px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;cursor:pointer;
+    padding:14px 26px;border-radius:12px;font-weight:700;font-size:15px;
+    border:none;transition:.2s ease;font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(255,107,53,.35)}
+  .btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px)}
+  .btn-outline{background:transparent;color:var(--navy);border:2px solid var(--line)}
+  .btn-outline:hover{border-color:var(--navy);background:#fff}
+  .btn-light{background:#fff;color:var(--navy)}
+  .btn-light:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+
+  /* HEADER */
+  header{
+    position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;color:var(--navy)}
+  .logo-mark{
+    width:40px;height:40px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--navy),var(--navy-light));color:#fff;font-size:20px;
+  }
+  .logo small{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.5px}
+  nav.links{display:flex;gap:6px}
+  nav.links a{
+    padding:9px 14px;border-radius:10px;font-weight:600;font-size:15px;
+    color:#334155;transition:.15s;
+  }
+  nav.links a:hover{background:var(--bg)}
+  nav.links a.active{color:var(--accent);background:#fff3ee}
+  .nav-phone{display:flex;align-items:center;gap:14px}
+  .nav-phone a.tel{font-weight:800;color:var(--navy);font-size:16px;white-space:nowrap}
+  .nav-phone a.tel:hover{color:var(--accent)}
+  .burger{display:none;background:none;border:none;font-size:26px;cursor:pointer;color:var(--navy)}
+  .mobile-menu{display:none;flex-direction:column;padding:10px 0 16px;border-top:1px solid var(--line)}
+  .mobile-menu a{padding:12px 20px;font-weight:600;color:#334155}
+  .mobile-menu a.active{color:var(--accent)}
+  .mobile-menu.open{display:flex}
+
+  /* HERO */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;padding:80px 0 90px;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(255,107,53,.35), transparent 40%),
+      radial-gradient(circle at 15% 90%, rgba(27,58,99,.9), transparent 55%),
+      linear-gradient(135deg,#0f2a4a 0%,#12345c 55%,#0c2340 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);
+    background-size:26px 26px;opacity:.6;pointer-events:none;
+  }
+  .hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero h1{color:#fff;margin-bottom:18px}
+  .hero p{font-size:18px;color:#c9d6e6;margin-bottom:28px;max-width:520px}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+  .hero-badge{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+    padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600;
+  }
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+    border-radius:20px;padding:28px;backdrop-filter:blur(6px);
+  }
+  .hero-card h3{color:#fff;margin-bottom:16px;font-size:17px}
+  .hero-card .row{
+    display:flex;justify-content:space-between;gap:14px;padding:11px 0;
+    border-bottom:1px dashed rgba(255,255,255,.14);font-size:15px;color:#dbe6f2;
+  }
+  .hero-card .row:last-child{border-bottom:none}
+  .hero-card .row .price{color:#ffb08f;font-weight:800;white-space:nowrap}
+
+  /* FEATURES */
+  .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .feature{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;transition:.2s;
+  }
+  .feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:transparent}
+  .feature .ico{
+    width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+    font-size:25px;margin-bottom:16px;background:#fff3ee;
+  }
+  .feature h3{margin-bottom:8px}
+  .feature p{color:var(--muted);font-size:15px}
+
+  /* MAIN SERVICES */
+  .main-services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .ms-card{
+    background:#fff;border:2px solid var(--line);border-radius:var(--radius);
+    padding:28px;display:flex;flex-direction:column;transition:.2s;position:relative;
+  }
+  .ms-card:hover{box-shadow:var(--shadow-lg);border-color:var(--accent);transform:translateY(-3px)}
+  .ms-card .badge{
+    position:absolute;top:16px;right:16px;background:var(--accent);color:#fff;
+    font-size:11px;font-weight:800;padding:4px 10px;border-radius:6px;text-transform:uppercase;
+  }
+  .ms-card h3{margin-bottom:10px;padding-right:70px}
+  .ms-card p{color:var(--muted);font-size:15px;flex:1;margin-bottom:18px}
+  .ms-card .price{font-size:26px;font-weight:900;color:var(--navy);margin-bottom:16px}
+  .ms-card .price span{font-size:14px;color:var(--muted);font-weight:600}
+
+  /* OTHER SERVICES */
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .srv-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;display:flex;flex-direction:column;transition:.2s;
+  }
+  .srv-card:hover{box-shadow:var(--shadow-lg);border-color:transparent;transform:translateY(-3px)}
+  .srv-card .tag{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}
+  .srv-card h3{margin-bottom:10px}
+  .srv-card p{color:var(--muted);font-size:15px;flex:1;margin-bottom:18px}
+  .srv-card .price{font-size:22px;font-weight:900;color:var(--navy);margin-bottom:16px}
+
+  /* STEPS */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:step}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 18px;position:relative;text-align:center;
+  }
+  .step::before{
+    counter-increment:step;content:counter(step);
+    width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+    background:var(--navy);color:#fff;font-weight:800;margin:0 auto 12px;
+  }
+  .step h3{font-size:15px;margin-bottom:6px}
+  .step p{font-size:13px;color:var(--muted)}
+
+  /* PROMO */
+  .promo{
+    background:linear-gradient(135deg,var(--accent),#ff8a5c);color:#fff;
+    border-radius:20px;padding:44px;display:flex;align-items:center;
+    justify-content:space-between;gap:28px;flex-wrap:wrap;box-shadow:var(--shadow-lg);
+  }
+  .promo h2{color:#fff;margin-bottom:8px}
+  .promo p{color:#ffe4d6;font-size:16px;max-width:560px}
+  .promo .big{font-size:38px;font-weight:900;line-height:1}
+
+  /* REVIEWS */
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .review{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  }
+  .review .stars{color:#ffb400;font-size:16px;margin-bottom:12px;letter-spacing:2px}
+  .review p{color:#334155;font-size:15px;margin-bottom:18px}
+  .review .who{display:flex;align-items:center;gap:12px}
+  .review .av{
+    width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;
+    display:grid;place-items:center;font-weight:800;
+  }
+  .review .who b{display:block;font-size:15px;color:var(--navy)}
+  .review .who small{color:var(--muted);font-size:13px}
+
+  /* INFO / MAP */
+  .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+  .info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+  .info-card h3{margin-bottom:18px}
+  .info-line{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .info-line:last-child{border-bottom:none}
+  .info-line .ii{font-size:22px;flex-shrink:0}
+  .info-line .it{font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+  .info-line .iv{font-size:16px;font-weight:700;color:var(--navy)}
+  .map-box{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    background:#eef2f7;min-height:360px;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;text-align:center;padding:0;position:relative;
+  }
+  .map-box iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+
+  /* PRICE PAGE */
+  .price-section{margin-bottom:36px}
+  .price-section h3{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-size:20px}
+  .price-table{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .price-row{
+    display:grid;grid-template-columns:1fr auto;gap:20px;padding:16px 22px;
+    border-bottom:1px solid var(--line);align-items:center;
+  }
+  .price-row:last-child{border-bottom:none}
+  .price-row:nth-child(even){background:#fafbfd}
+  .price-row .pn{font-weight:600;color:#1e293b}
+  .price-row .pn small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:2px}
+  .price-row .pp{font-weight:800;color:var(--accent);white-space:nowrap;font-size:16px}
+  .note{
+    background:#fff8f4;border:1px solid #ffe0d1;border-radius:12px;
+    padding:16px 20px;color:#8a4a2a;font-size:14px;margin-top:20px;
+  }
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+  .about-grid p{color:#334155;margin-bottom:14px;font-size:16px}
+  .about-visual{
+    border-radius:20px;padding:40px;color:#fff;text-align:center;
+    background:
+      radial-gradient(circle at 80% 20%, rgba(255,107,53,.4), transparent 45%),
+      linear-gradient(135deg,#0f2a4a,#1b3a63);
+    box-shadow:var(--shadow-lg);
+  }
+  .about-visual .big-ico{font-size:64px;margin-bottom:14px}
+  .about-visual b{font-size:20px;display:block;margin-bottom:8px}
+  .about-visual small{color:#c9d6e6}
+
+  /* EQUIPMENT */
+  .equip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:8px}
+  .equip{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .equip .ei{font-size:28px;margin-bottom:10px}
+  .equip b{display:block;color:var(--navy);margin-bottom:4px}
+  .equip small{color:var(--muted);font-size:14px;line-height:1.5;display:block}
+
+  /* CONTACT */
+  .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  form.contact{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+  form.contact label{display:block;font-size:14px;font-weight:700;color:var(--navy);margin:0 0 6px}
+  form.contact input,form.contact textarea{
+    width:100%;padding:13px 16px;border:1.5px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:15px;margin-bottom:18px;transition:.15s;background:#fafbfd;
+  }
+  form.contact input:focus,form.contact textarea:focus{outline:none;border-color:var(--accent);background:#fff}
+  form.contact textarea{resize:vertical;min-height:100px}
+  .form-msg{display:none;background:#e8f7ee;color:#1a7a44;padding:14px;border-radius:10px;font-weight:600;margin-top:8px}
+  .form-msg.show{display:block}
+
+  /* SOCIAL */
+  .social-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .social-btn{
+    display:inline-flex;align-items:center;gap:8px;padding:10px 18px;
+    border-radius:10px;font-weight:700;font-size:14px;transition:.15s;
+    background:var(--bg);border:1px solid var(--line);color:var(--navy);
+  }
+  .social-btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+  /* FOOTER */
+  footer{background:var(--navy);color:#c9d6e6;padding:56px 0 28px;margin-top:20px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px;margin-bottom:36px}
+  .foot-grid h4{color:#fff;font-size:16px;margin-bottom:16px}
+  .foot-grid a,.foot-grid p{color:#a9bcd4;font-size:14px;display:block;margin-bottom:10px;transition:.15s}
+  .foot-grid a:hover{color:#fff}
+  .foot-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900;font-size:19px;margin-bottom:14px}
+  .foot-logo .logo-mark{background:rgba(255,255,255,.14)}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#8fa5c0}
+  .socials{display:flex;gap:10px;margin-top:6px}
+  .socials a{
+    width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.1);
+    display:grid;place-items:center;font-size:14px;font-weight:700;margin:0;transition:.15s;
+  }
+  .socials a:hover{background:var(--accent)}
+
+  /* PAGES */
+  .page{display:none;animation:fade .35s ease}
+  .page.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+  .page-banner{
+    background:linear-gradient(135deg,var(--navy),var(--navy-light));color:#fff;
+    padding:52px 0;margin-bottom:0;
+  }
+  .page-banner h1{color:#fff;margin-bottom:10px}
+  .page-banner p{color:#c9d6e6;font-size:17px;max-width:640px}
+  .breadcrumb{font-size:13px;color:#8fa5c0;margin-bottom:14px}
+  .breadcrumb b{color:#fff}
+
+  @media(max-width:980px){
+    .hero .container{grid-template-columns:1fr}
+    .hero-card{max-width:480px}
+    .features-grid,.main-services,.services-grid,.reviews{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .info-grid,.about-grid,.contact-wrap,.equip-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:720px){
+    nav.links,.nav-phone .btn{display:none}
+    .nav-phone a.tel{font-size:15px}
+    .burger{display:block}
+    .features-grid,.main-services,.services-grid,.reviews,.steps,.equip-grid{grid-template-columns:1fr}
+    section{padding:48px 0}
+    .hero{padding:56px 0 64px}
+    .promo{padding:30px;text-align:center;justify-content:center}
+    .promo .big{font-size:30px}
+    .foot-grid{grid-template-columns:1fr}
+    .price-row{grid-template-columns:1fr;gap:6px}
+    .price-row .pp{font-size:15px}
+    .ms-card h3{padding-right:0}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container nav">
+    <a href="#home" class="logo">
+      <span class="logo-mark">🛠</span>
+      <span>RemNootService<small>Дзержинский</small></span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#home" data-nav="home">Главная</a>
+      <a href="#services" data-nav="services">Услуги и цены</a>
+      <a href="#about" data-nav="about">О сервисе</a>
+      <a href="#reviews" data-nav="reviews">Отзывы</a>
+      <a href="#contacts" data-nav="contacts">Контакты</a>
+    </nav>
+    <div class="nav-phone">
+      <a href="tel:+79951170916" class="tel">8 995 117 09 16</a>
+      <a href="#contacts" class="btn btn-primary">Записаться</a>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </div>
+  <div class="container mobile-menu" id="mobileMenu">
+    <a href="#home" data-nav="home">Главная</a>
+    <a href="#services" data-nav="services">Услуги и цены</a>
+    <a href="#about" data-nav="about">О сервисе</a>
+    <a href="#reviews" data-nav="reviews">Отзывы</a>
+    <a href="#contacts" data-nav="contacts">Контакты</a>
+  </div>
+</header>
+
+<!-- HOME -->
+<main id="home" class="page active">
+  <section class="hero">
+    <div class="container">
+      <div>
+        <div class="hero-badges">
+          <span class="hero-badge">✅ Гарантия на работы</span>
+          <span class="hero-badge">🔍 Бесплатная диагностика</span>
+          <span class="hero-badge">⚡ Экстренный ремонт</span>
+        </div>
+        <h1>Профессиональный ремонт компьютерной техники в Дзержинском</h1>
+        <p>Ремонтируем ноутбуки, компьютеры, моноблоки и телевизоры любой сложности. Бесплатная диагностика без разборки — или бесплатно при согласии на ремонт.</p>
+        <div class="hero-cta">
+          <a href="#contacts" class="btn btn-primary">Записаться на ремонт →</a>
+          <a href="#services" class="btn btn-light">Смотреть цены</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Основные услуги</h3>
+        <div class="row"><span>Бесплатная диагностика</span><span class="price">0 ₽</span></div>
+        <div class="row"><span>Ремонт ноутбуков любой сложности</span><span class="price">от 3 500 ₽</span></div>
+        <div class="row"><span>Ремонт ПК</span><span class="price">от 3 500 ₽</span></div>
+        <div class="row"><span>Ремонт телевизоров</span><span class="price">от 10 000 ₽</span></div>
+        <div class="row"><span>Сложный ремонт материнских плат</span><span class="price">от 12 000 ₽</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Основные услуги</h2>
+        <p>Ключевые работы, с которыми к нам обращаются чаще всего.</p>
+      </div>
+      <div class="main-services">
+        <div class="ms-card">
+          <div class="badge">Бесплатно</div>
+          <h3>Бесплатная диагностика</h3>
+          <p>Диагностика без разборки устройства или бесплатно при согласии на ремонт. Выявляем причину неисправности до начала работ.</p>
+          <div class="price">0 ₽</div>
+        </div>
+        <div class="ms-card">
+          <h3>Ремонт ноутбуков любой сложности</h3>
+          <p>От замены комплектующих и чистки до сложной пайки. Работаем с ноутбуками любых брендов.</p>
+          <div class="price">от 3 500 ₽</div>
+        </div>
+        <div class="ms-card">
+          <h3>Ремонт ПК</h3>
+          <p>Ремонт системных блоков, замена комплектующих, чистка и профилактика, установка и настройка ПО.</p>
+          <div class="price">от 3 500 ₽</div>
+        </div>
+        <div class="ms-card">
+          <h3>Ремонт телевизоров</h3>
+          <p>Диагностика и ремонт ЖК и LED телевизоров, замена подсветки, блоков питания и матриц.</p>
+          <div class="price">от 10 000 ₽</div>
+        </div>
+        <div class="ms-card">
+          <h3>Сложный ремонт материнских плат ноутбука</h3>
+          <p>Компонентный ремонт: замена чипов, пайка BGA, восстановление цепей питания и контроллеров.</p>
+          <div class="price">от 12 000 ₽</div>
+        </div>
+        <div class="ms-card">
+          <div class="badge">Гарантия</div>
+          <h3>Гарантия на все работы</h3>
+          <p>Предоставляем гарантию на ремонт и установленные комплектующие. Работаем официально.</p>
+          <div class="price" style="color:var(--accent)">✓</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>Почему выбирают RemNootService</h2>
+        <p>Мы делаем ремонт понятным, быстрым и надёжным — без скрытых платежей и навязанных услуг.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature"><div class="ico">🛡️</div><h3>Гарантия на все работы</h3><p>Предоставляем гарантию на ремонт и установленные комплектующие.</p></div>
+        <div class="feature"><div class="ico">🔍</div><h3>Прозрачная диагностика</h3><p>Бесплатная диагностика без разборки или бесплатно при согласии на ремонт. Никаких навязанных услуг.</p></div>
+        <div class="feature"><div class="ico">🧰</div><h3>Ремонт любой сложности</h3><p>От чистки от пыли до пайки материнских плат и замены чипов.</p></div>
+        <div class="feature"><div class="ico">🔬</div><h3>Современное оборудование</h3><p>ИК-паяльные станции, осциллографы, стенды диагностики памяти.</p></div>
+        <div class="feature"><div class="ico">⚡</div><h3>Экстренный ремонт</h3><p>Срочное восстановление техники, когда ждать нельзя.</p></div>
+        <div class="feature"><div class="ico">💻</div><h3>Любые бренды</h3><p>Dell, HP, Lenovo, Asus, Acer, MSI, Apple и другие производители.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Как мы работаем</h2>
+        <p>Пять простых шагов от заявки до выдачи техники с гарантией.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Заявка</h3><p>Звонок или сообщение</p></div>
+        <div class="step"><h3>Диагностика</h3><p>Бесплатно</p></div>
+        <div class="step"><h3>Согласование</h3><p>Цена и сроки</p></div>
+        <div class="step"><h3>Ремонт</h3><p>Выполняем работы</p></div>
+        <div class="step"><h3>Выдача</h3><p>С гарантией</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="promo">
+        <div>
+          <h2>Скидка 10% на вторую услугу</h2>
+          <p>Воспользуйтесь акцией при заказе двух и более услуг. Действует до 01.01.2028.</p>
+        </div>
+        <div class="big">−10%</div>
+        <a href="#contacts" class="btn btn-light">Записаться →</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>Отзывы клиентов</h2>
+        <p>Нам доверяют жители Дзержинского и ближайших городов.</p>
+      </div>
+      <div class="reviews" id="homeReviews"></div>
+      <div style="text-align:center;margin-top:34px">
+        <a href="#reviews" class="btn btn-outline">Все отзывы →</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Контакты и график работы</h3>
+          <div class="info-line"><span class="ii">📍</span><div><div class="it">Адрес</div><div class="iv">МО, г. Дзержинский, ул. Лесная, 11</div></div></div>
+          <div class="info-line"><span class="ii">📞</span><div><div class="it">Телефон</div><div class="iv"><a href="tel:+79951170916">8 995 117 09 16</a></div></div></div>
+          <div class="info-line"><span class="ii">✉️</span><div><div class="it">Email</div><div class="iv"><a href="mailto:remnootservice@gmail.com">remnootservice@gmail.com</a></div></div></div>
+          <div class="info-line"><span class="ii">🕒</span><div><div class="it">График работы</div><div class="iv">Вт–Пт: 11:00–20:00<br>Сб–Вс: 11:00–18:00<br>Пн — выходной</div></div></div>
+          <div class="social-row">
+            <a href="https://vk.com/remnoot" target="_blank" rel="noopener" class="social-btn">VK</a>
+            <a href="https://t.me/remnooteservice" target="_blank" rel="noopener" class="social-btn">Telegram</a>
+            <a href="https://m.dzen.ru/remnootservice" target="_blank" rel="noopener" class="social-btn">Дзен</a>
+            <a href="https://rutube.ru/channel/36776038/" target="_blank" rel="noopener" class="social-btn">Rutube</a>
+          </div>
+        </div>
+        <div class="map-box">
+          <iframe src="https://yandex.ru/map-widget/v1/?ll=37.856866%2C55.630576&z=19&pt=37.857003%2C55.630507,pm2rdm" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SERVICES -->
+<main id="services" class="page">
+  <div class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">Главная / <b>Услуги и цены</b></div>
+      <h1>Услуги и цены</h1>
+      <p>Актуальный прайс-лист. Точная стоимость ремонта определяется после диагностики.</p>
+    </div>
+  </div>
+  <section>
+    <div class="container" style="max-width:900px">
+
+      <div class="price-section">
+        <h3>⭐ Основные услуги</h3>
+        <div class="price-table">
+          <div class="price-row"><div class="pn">Бесплатная диагностика<small>Без разборки или бесплатно при согласии на ремонт</small></div><div class="pp">0 ₽</div></div>
+          <div class="price-row"><div class="pn">Ремонт ноутбуков любой сложности</div><div class="pp">от 3 500 ₽</div></div>
+          <div class="price-row"><div class="pn">Ремонт ПК</div><div class="pp">от 3 500 ₽</div></div>
+          <div class="price-row"><div class="pn">Ремонт телевизоров</div><div class="pp">от 10 000 ₽</div></div>
+          <div class="price-row"><div class="pn">Сложный ремонт материнских плат ноутбука</div><div class="pp">от 12 000 ₽</div></div>
+        </div>
+      </div>
+
+      <div class="price-section">
+        <h3>🔍 Диагностика</h3>
+        <div class="price-table">
+          <div class="price-row"><div class="pn">Диагностика без разборки устройства<small>Экспресс-проверка неисправности</small></div><div class="pp">Бесплатно</div></div>
+          <div class="price-row"><div class="pn">Диагностика с разборкой при согласии на ремонт<small>Полная разборка и выявление причины</small></div><div class="pp">Бесплатно</div></div>
+          <div class="price-row"><div class="pn">Диагностика с разборкой при отказе от ремонта</div><div class="pp">2 000 ₽</div></div>
+        </div>
+      </div>
+
+      <div class="price-section">
+        <h3>🧰 Ремонт ПК и комплектующих</h3>
+        <div class="price-table">
+          <div class="price-row"><div class="pn">Ремонт системного блока ПК</div><div class="pp">3 500 ₽</div></div>
+          <div class="price-row"><div class="pn">Ремонт материнской платы ПК<small>Компонентный ремонт</small></div><div class="pp">от 3 500 ₽</div></div>
+          <div class="price-row"><div class="pn">Ремонт кулеров и системы охлаждения</div><div class="pp">3 500 ₽</div></div>
+          <div class="price-row"><div class="pn">Ремонт звуковой / сетевой карты</div><div class="pp">2 000 ₽</div></div>
+          <div class="price-row"><div class="pn">Замена видеокарты<small>Работа</small></div><div class="pp">2 000 ₽</div></div>
+          <div class="price-row"><div class="pn">Замена батарейки BIOS</div><div class="pp">2 100 ₽</div></div>
+          <div class="price-row"><div class="pn">Тестирование комплектующих на стенде</div><div class="pp">3 500 ₽</div></div>
+          <div class="price-row"><div class="pn">Апгрейд компьютера или ноутбука</div><div class="pp">от 3 500 ₽</div></div>
+        </div>
+      </div>
+
+      <div class="price-section">
+        <h3>💾 Восстановление данных</h3>
+        <div class="price-table">
+          <div class="price-row"><div class="pn">Восстановление данных с HDD, SSD, флешек</div><div class="pp">от 8 000 ₽</div></div>
+        </div>
+      </div>
+
+      <div class="note">
+        ⚠️ Точная стоимость ремонта определяется после диагностики. Диагностика без разборки — бесплатно. Диагностика с разборкой бесплатна при согласии на ремонт; при отказе от ремонта — 2 000 ₽. На все работы предоставляется гарантия.
+      </div>
+      <div style="text-align:center;margin-top:36px">
+        <a href="#contacts" class="btn btn-primary">Записаться на диагностику →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ABOUT -->
+<main id="about" class="page">
+  <div class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">Главная / <b>О сервисе</b></div>
+      <h1>О сервисе RemNootService</h1>
+      <p>Комплексный подход, прозрачность и честность в каждом ремонте.</p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <h2>Ремонт, которому можно доверять</h2>
+          <p>RemNootService — сервисный центр в Дзержинском, специализирующийся на ремонте и обслуживании компьютерной техники. Мы работаем с ноутбуками, компьютерами, моноблоками и телевизорами любых брендов.</p>
+          <p>Наш подход — прозрачность на каждом этапе: диагностика бесплатная (без разборки или при согласии на ремонт), вы согласовываете цену и сроки до начала работ и получаете гарантию на результат.</p>
+          <p>Мы выполняем как простые задачи (чистка от пыли, замена термопасты, установка ПО), так и сложный компонентный ремонт — пайку материнских плат, замену чипов и восстановление данных.</p>
+        </div>
+        <div class="about-visual">
+          <div class="big-ico">🔬</div>
+          <b>Современная мастерская</b>
+          <small>ИК-паяльные станции, осциллографы, стенды диагностики памяти и профессиональное оборудование для сложного ремонта.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <h2>Наше оборудование</h2>
+        <p>Профессиональная техника для точной диагностики и качественного ремонта.</p>
+      </div>
+      <div class="equip-grid">
+        <div class="equip"><div class="ei">🔥</div><b>ИК-паяльные станции</b><small>Для пайки BGA-чипов и сложных компонентов.</small></div>
+        <div class="equip"><div class="ei">📈</div><b>Осциллографы</b><small>Точная диагностика электрических цепей.</small></div>
+        <div class="equip"><div class="ei">🧪</div><b>Стенды диагностики памяти</b><small>Проверка оперативной памяти и накопителей.</small></div>
+        <div class="equip"><div class="ei">🔧</div><b>Профессиональный инструмент</b><small>Для аккуратного ремонта любых устройств.</small></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Прозрачность диагностики</h2>
+        <p>Мы объясняем, за что вы платите.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature"><div class="ico">💳</div><h3>Бесплатная диагностика</h3><p>Без разборки — всегда бесплатно. С разборкой — бесплатно при согласии на ремонт.</p></div>
+        <div class="feature"><div class="ico">📋</div><h3>Согласование до работ</h3><p>Вы утверждаете цену и сроки до начала ремонта.</p></div>
+        <div class="feature"><div class="ico">🚫</div><h3>Без навязывания</h3><p>Ремонтируем только то, что действительно нужно.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- REVIEWS -->
+<main id="reviews" class="page">
+  <div class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">Главная / <b>Отзывы</b></div>
+      <h1>Отзывы клиентов</h1>
+      <p>Что говорят о нас жители Дзержинского и ближайших городов.</p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="reviews" id="allReviews"></div>
+      <div style="text-align:center;margin-top:40px">
+        <a href="https://yandex.ru/maps/-/CXHrf0Mw" target="_blank" rel="noopener" class="btn btn-primary">Оставить отзыв на Яндекс.Картах →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CONTACTS -->
+<main id="contacts" class="page">
+  <div class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">Главная / <b>Контакты</b></div>
+      <h1>Контакты</h1>
+      <p>Свяжитесь с нами удобным способом или оставьте заявку — мы перезвоним.</p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="contact-wrap">
+        <div>
+          <div class="info-card">
+            <h3>Как нас найти</h3>
+            <div class="info-line"><span class="ii">📍</span><div><div class="it">Адрес</div><div class="iv">МО, г. Дзержинский, ул. Лесная, 11</div></div></div>
+            <div class="info-line"><span class="ii">📞</span><div><div class="it">Телефон</div><div class="iv"><a href="tel:+79951170916">8 995 117 09 16</a></div></div></div>
+            <div class="info-line"><span class="ii">✉️</span><div><div class="it">Email</div><div class="iv"><a href="mailto:remnootservice@gmail.com">remnootservice@gmail.com</a></div></div></div>
+            <div class="info-line"><span class="ii">🕒</span><div><div class="it">График работы</div><div class="iv">Вт–Пт: 11:00–20:00<br>Сб–Вс: 11:00–18:00<br>Пн — выходной</div></div></div>
+          </div>
+          <div class="social-row" style="margin-top:20px">
+            <a href="https://vk.com/remnoot" target="_blank" rel="noopener" class="social-btn">VK</a>
+            <a href="https://t.me/remnooteservice" target="_blank" rel="noopener" class="social-btn">Telegram</a>
+            <a href="https://m.dzen.ru/remnootservice" target="_blank" rel="noopener" class="social-btn">Дзен</a>
+            <a href="https://rutube.ru/channel/36776038/" target="_blank" rel="noopener" class="social-btn">Rutube</a>
+          </div>
+          <div class="map-box" style="margin-top:24px">
+            <iframe src="https://yandex.ru/map-widget/v1/?ll=37.856866%2C55.630576&z=19&pt=37.857003%2C55.630507,pm2rdm" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <form class="contact" id="contactForm">
+          <h3 style="margin-bottom:20px">Оставить заявку</h3>
+          <label for="name">Имя</label>
+          <input type="text" id="name" placeholder="Как к вам обращаться" required>
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" required>
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" placeholder="Опишите неисправность (необязательно)"></textarea>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Отправить заявку</button>
+          <div class="form-msg" id="formMsg">✅ Спасибо! Мы свяжемся с вами в ближайшее время.</div>
+          <p style="font-size:12px;color:var(--muted);margin-top:14px">Нажимая кнопку, вы соглашаетесь с <a href="#privacy" style="color:var(--accent);text-decoration:underline">политикой конфиденциальности</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- PRIVACY -->
+<main id="privacy" class="page">
+  <div class="page-banner">
+    <div class="container">
+      <div class="breadcrumb">Главная / <b>Политика конфиденциальности</b></div>
+      <h1>Политика конфиденциальности</h1>
+    </div>
+  </div>
+  <section>
+    <div class="container" style="max-width:800px">
+      <p style="margin-bottom:16px">Настоящая Политика конфиденциальности определяет порядок обработки и защиты персональных данных пользователей сайта RemNootService.</p>
+      <h3 style="margin:24px 0 10px">1. Какие данные мы собираем</h3>
+      <p>При заполнении формы заявки вы добровольно предоставляете: имя, номер телефона и, при желании, комментарий.</p>
+      <h3 style="margin:24px 0 10px">2. Цели обработки</h3>
+      <p>Данные используются исключительно для связи с вами по вопросам ремонта. Мы не передаём их третьим лицам.</p>
+      <h3 style="margin:24px 0 10px">3. Контакты</h3>
+      <p>По вопросам обработки данных: <a href="mailto:remnootservice@gmail.com" style="color:var(--accent)">remnootservice@gmail.com</a>.</p>
+      <p style="margin-top:30px"><a href="#home" class="btn btn-outline">← На главную</a></p>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark">🛠</span> RemNootService</div>
+        <p>Ремонт ноутбуков, компьютеров, моноблоков и телевизоров в Дзержинском. Бесплатная диагностика, гарантия, качество.</p>
+        <div class="socials">
+          <a href="https://vk.com/remnoot" target="_blank" rel="noopener">VK</a>
+          <a href="https://t.me/remnooteservice" target="_blank" rel="noopener">TG</a>
+          <a href="https://m.dzen.ru/remnootservice" target="_blank" rel="noopener">ДЗ</a>
+          <a href="https://rutube.ru/channel/36776038/" target="_blank" rel="noopener">RT</a>
+        </div>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <a href="#home">Главная</a>
+        <a href="#services">Услуги и цены</a>
+        <a href="#about">О сервисе</a>
+        <a href="#reviews">Отзывы</a>
+      </div>
+      <div>
+        <h4>Основные услуги</h4>
+        <a href="#services">Бесплатная диагностика</a>
+        <a href="#services">Ремонт ноутбуков</a>
+        <a href="#services">Ремонт ПК</a>
+        <a href="#services">Ремонт телевизоров</a>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <p>г. Дзержинский, ул. Лесная, 11</p>
+        <a href="tel:+79951170916">8 995 117 09 16</a>
+        <a href="mailto:remnootservice@gmail.com">remnootservice@gmail.com</a>
+        <p>Вт–Пт: 11:00–20:00<br>Сб–Вс: 11:00–18:00<br>Пн — выходной</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> RemNootService. Все права защищены.</span>
+      <a href="#privacy" style="color:#8fa5c0">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Отзывы ---------- */
+const reviews = [
+  {name:'Виктор Н.', city:'Яндекс.Карты · 30.10.2025', text:'Дмитрий, очень классный специалист, всё сделал на следующий день. Помимо этого всё рассказал и показал. Сделал тесты видеокарты, я доволен. Всем рекомендую.', stars:5},
+  {name:'Алексей М.', city:'Дзержинский', text:'Отремонтировали материнскую плату ноутбука, которую в другом сервисе признали «неремонтопригодной». Работает уже полгода — полёт нормальный. Цены адекватные.', stars:5},
+  {name:'Ирина К.', city:'Дзержинский', text:'Чистили компьютер от пыли и меняли термопасту. Сделали быстро, всё объяснили, показали. Приятно, что не навязывают лишнего.', stars:5},
+  {name:'Дмитрий С.', city:'Люберцы', text:'Восстанавливали данные с жёсткого диска после залития. Часть файлов спасли, о чём честно предупредили заранее. Спасибо за прозрачность.', stars:5},
+  {name:'Ольга В.', city:'Дзержинский', text:'Меняли батарейку BIOS и настраивали систему. Всё сделали в день обращения. Вежливые мастера, гарантия на работы.', stars:5},
+  {name:'Сергей П.', city:'Котельники', text:'Обращался с ремонтом видеокарты. Понравилось, что сначала провели диагностику и согласовали цену, а не выставили счёт постфактум.', stars:5},
+  {name:'Марина Т.', city:'Дзержинский', text:'Экстренно понадобился ремонт ноутбука перед защитой диплома. Успели за день. Огромное спасибо за оперативность!', stars:5}
+];
+const starStr = n => '★★★★★'.slice(0, n);
+function reviewCard(r){
+  const initial = r.name.charAt(0);
+  return `<div class="review"><div class="stars">${starStr(r.stars)}</div><p>«${r.text}»</p><div class="who"><div class="av">${initial}</div><div><b>${r.name}</b><small>${r.city}</small></div></div></div>`;
+}
+document.getElementById('homeReviews').innerHTML = reviews.slice(0,3).map(reviewCard).join('');
+document.getElementById('allReviews').innerHTML = reviews.map(reviewCard).join('');
+
+/* ---------- Роутинг ---------- */
+const pages = document.querySelectorAll('.page');
+const navLinks = document.querySelectorAll('[data-nav]');
+function setActive(id){
+  pages.forEach(p => p.classList.toggle('active', p.id === id));
+  navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('data-nav') === id));
+  window.scrollTo({top:0, behavior:'instant'});
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+function route(){
+  const id = (location.hash || '#home').replace('#','');
+  if(document.getElementById(id)) setActive(id);
+}
+window.addEventListener('hashchange', route);
+window.addEventListener('DOMContentLoaded', route);
+
+/* ---------- Мобильное меню ---------- */
+document.getElementById('burger').addEventListener('click', () => {
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+
+/* ---------- Форма ---------- */
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const comment = document.getElementById('comment').value.trim();
+  const body = `Имя: ${name}%0D%0AТелефон: ${phone}%0D%0AКомментарий: ${comment}`;
+  window.location.href = `mailto:remnootservice@gmail.com?subject=Заявка с сайта RemNootService&body=${body}`;
+  document.getElementById('formMsg').classList.add('show');
+  this.reset();
+  setTimeout(() => document.getElementById('formMsg').classList.remove('show'), 5000);
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
