@@ -68,13 +68,10 @@
 </script>
 <style>
   :root{
-    /* Цветовая схема по баннеру: ледяной голубой фон, глубокий синий, ярко-синий и зелёный акценты */
     --navy:#0b2239;
     --navy-light:#1565c0;
     --blue:#1976d2;
-    --cyan:#29b6f6;
     --bg:#eef7ff;
-    --white:#ffffff;
     --accent:#00b84a;
     --accent-dark:#00963c;
     --accent-glow:rgba(0,184,74,.35);
@@ -148,48 +145,6 @@
   .mobile-menu a.active{color:var(--accent-dark)}
   .mobile-menu.open{display:flex}
 
-  /* TOP BANNER UNDER HEADER */
-  .top-banner-wrap{
-    background:linear-gradient(180deg,#dff1ff 0%,var(--bg) 100%);
-    padding:18px 0 8px;
-  }
-  .top-banner{
-    position:relative;display:block;border-radius:18px;overflow:hidden;
-    border:3px solid #8ccbfa;box-shadow:0 12px 32px rgba(21,101,192,.18);
-    background:#e9f6ff;transition:.2s ease;
-  }
-  .top-banner:hover{
-    transform:translateY(-2px);
-    box-shadow:0 16px 40px rgba(0,184,74,.22);
-    border-color:var(--accent);
-  }
-  .top-banner img{width:100%;height:auto;display:block}
-  .top-banner-fallback{
-    display:none;padding:28px 24px;text-align:center;
-    background:
-      radial-gradient(circle at 85% 20%, rgba(0,184,74,.22), transparent 45%),
-      radial-gradient(circle at 15% 85%, rgba(25,118,210,.18), transparent 50%),
-      linear-gradient(135deg,#e3f4ff,#ffffff);
-  }
-  .top-banner.no-img img{display:none}
-  .top-banner.no-img .top-banner-fallback{display:block}
-  .top-banner-fallback .fb-line1{
-    font-size:clamp(24px,4vw,44px);font-weight:900;color:#0b1220;letter-spacing:.5px;
-    text-transform:uppercase;line-height:1.1;
-  }
-  .top-banner-fallback .fb-blue{
-    display:inline-block;color:#1565c0;font-size:clamp(16px,2.2vw,24px);
-    text-transform:uppercase;font-weight:900;margin-top:4px;
-  }
-  .top-banner-fallback .fb-phone{
-    display:inline-block;margin-top:12px;font-size:clamp(20px,3vw,32px);
-    font-weight:900;color:#00a844;text-transform:uppercase;
-  }
-  .top-banner-fallback .fb-addr{
-    margin-top:8px;font-size:clamp(15px,2vw,22px);font-weight:900;
-    color:#00963c;text-transform:uppercase;
-  }
-
   /* HERO */
   .hero{
     position:relative;overflow:hidden;color:#fff;padding:64px 0 76px;
@@ -252,19 +207,6 @@
   .ms-card h3{margin-bottom:10px;padding-right:70px}
   .ms-card p{color:var(--muted);font-size:15px;flex:1;margin-bottom:18px}
   .ms-card .price{font-size:26px;font-weight:900;color:var(--navy);margin-bottom:16px}
-  .ms-card .price span{font-size:14px;color:var(--muted);font-weight:600}
-
-  /* OTHER SERVICES */
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .srv-card{
-    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
-    padding:26px;display:flex;flex-direction:column;transition:.2s;
-  }
-  .srv-card:hover{box-shadow:var(--shadow-lg);border-color:var(--blue);transform:translateY(-3px)}
-  .srv-card .tag{font-size:13px;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}
-  .srv-card h3{margin-bottom:10px}
-  .srv-card p{color:var(--muted);font-size:15px;flex:1;margin-bottom:18px}
-  .srv-card .price{font-size:22px;font-weight:900;color:var(--navy);margin-bottom:16px}
 
   /* STEPS */
   .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:step}
@@ -422,7 +364,7 @@
   @media(max-width:980px){
     .hero .container{grid-template-columns:1fr}
     .hero-card{max-width:480px}
-    .features-grid,.main-services,.services-grid,.reviews{grid-template-columns:repeat(2,1fr)}
+    .features-grid,.main-services,.reviews{grid-template-columns:repeat(2,1fr)}
     .steps{grid-template-columns:repeat(3,1fr)}
     .info-grid,.about-grid,.contact-wrap,.equip-grid{grid-template-columns:1fr}
     .foot-grid{grid-template-columns:1fr 1fr}
@@ -431,7 +373,7 @@
     nav.links,.nav-phone .btn{display:none}
     .nav-phone a.tel{font-size:14px;padding:5px 8px}
     .burger{display:block}
-    .features-grid,.main-services,.services-grid,.reviews,.steps,.equip-grid{grid-template-columns:1fr}
+    .features-grid,.main-services,.reviews,.steps,.equip-grid{grid-template-columns:1fr}
     section{padding:48px 0}
     .hero{padding:48px 0 56px}
     .promo{padding:30px;text-align:center;justify-content:center}
@@ -440,7 +382,6 @@
     .price-row{grid-template-columns:1fr;gap:6px}
     .price-row .pp{font-size:15px}
     .ms-card h3{padding-right:0}
-    .top-banner-wrap{padding:12px 0 4px}
   }
 </style>
 </head>
@@ -453,7 +394,7 @@
       <span class="logo-mark">🛠</span>
       <span>RemNootService<small>Дзержинский</small></span>
     </a>
-    <nav class="links" id="navLinks">
+    <nav class="links">
       <a href="#home" data-nav="home">Главная</a>
       <a href="#services" data-nav="services">Услуги и цены</a>
       <a href="#about" data-nav="about">О сервисе</a>
@@ -477,22 +418,6 @@
 
 <!-- HOME -->
 <main id="home" class="page active">
-
-  <!-- ИНТЕГРИРОВАННЫЙ БАННЕР ПОД ШАПКОЙ -->
-  <div class="top-banner-wrap">
-    <div class="container">
-      <a href="tel:+79951170916" class="top-banner" id="topBanner" aria-label="Ремонт компьютера, ноутбука, телевизора — позвонить 8 995 117 09 16">
-        <img src="banner.jpg" alt="Ремонт компьютера, ноутбука, телевизора любой сложности — Дзержинский, Лесная 11, тел. 8 995 117 09 16" onerror="document.getElementById('topBanner').classList.add('no-img')">
-        <div class="top-banner-fallback">
-          <div class="fb-line1">Ремонт компьютера, ноутбука, телевизора</div>
-          <div class="fb-blue">любой сложности</div>
-          <div class="fb-phone">Т. 8 995 117 09 16</div>
-          <div class="fb-addr">Дзержинский, Лесная 11</div>
-        </div>
-      </a>
-    </div>
-  </div>
-
   <section class="hero">
     <div class="container">
       <div>
@@ -918,11 +843,15 @@ document.getElementById('allReviews').innerHTML = reviews.map(reviewCard).join('
 const pages = document.querySelectorAll('.page');
 const navLinks = document.querySelectorAll('[data-nav]');
 function setActive(id){
-  pages.forEach(p => p.classList.toggle('active', p.id === id));
+  const target = document.getElementById(id);
+  if (!target) return;
+  const wasActive = target.classList.contains('active');
+  pages.forEach(p => p.classList.toggle('active', p === target));
   navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('data-nav') === id));
-  window.scrollTo({top:0, behavior:'instant'});
+  window.scrollTo({top:0, behavior:'auto'});
   document.getElementById('mobileMenu').classList.remove('open');
-  if (typeof ym === 'function') {
+  /* Хит в Метрику только при реальной смене раздела (не на первой загрузке) */
+  if (!wasActive && typeof ym === 'function') {
     ym(115179279, 'hit', location.origin + location.pathname + '#' + id, {
       title: document.title,
       referrer: location.href
