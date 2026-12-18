@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115179279', 'ym');
+
+    ym(115179279, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115179279" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RemNootService — Ремонт ноутбуков и компьютеров в Дзержинском | Гарантия</title>
@@ -833,6 +846,13 @@ function setActive(id){
   navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('data-nav') === id));
   window.scrollTo({top:0, behavior:'instant'});
   document.getElementById('mobileMenu').classList.remove('open');
+  /* Отправляем хит в Метрику при смене раздела (SPA-роутинг) */
+  if (typeof ym === 'function') {
+    ym(115179279, 'hit', location.origin + location.pathname + '#' + id, {
+      title: document.title,
+      referrer: location.href
+    });
+  }
 }
 function route(){
   const id = (location.hash || '#home').replace('#','');
@@ -852,6 +872,10 @@ document.getElementById('contactForm').addEventListener('submit', function(e){
   const name = document.getElementById('name').value.trim();
   const phone = document.getElementById('phone').value.trim();
   const comment = document.getElementById('comment').value.trim();
+  /* Цель Метрики: отправка заявки */
+  if (typeof ym === 'function') {
+    ym(115179279, 'reachGoal', 'FORM_SUBMIT');
+  }
   const body = `Имя: ${name}%0D%0AТелефон: ${phone}%0D%0AКомментарий: ${comment}`;
   window.location.href = `mailto:remnootservice@gmail.com?subject=Заявка с сайта RemNootService&body=${body}`;
   document.getElementById('formMsg').classList.add('show');
